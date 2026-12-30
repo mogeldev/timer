@@ -1,5 +1,7 @@
 # timer
 
+[![Build Status](https://github.com/mogeldev/timer/actions/workflows/build.yml/badge.svg)](https://github.com/mogeldev/timer/actions/workflows/build.yml)
+
 Small always-on-top widget for running several countdown timers at once. Pure PowerShell 5.1 with Windows Forms: nothing to install on Windows 10 or 11.
 
 ## Run
